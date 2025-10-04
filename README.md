@@ -34,7 +34,7 @@ Follow these steps to deploy the application.
 Clone this repository to your local machine:
 
 ```sh
-git clone https://github.com/trivikramm/Scalable-Web-Application-with-ALB-and-Auto-Scaling.git
+git clone https://github.com/karthik6033/Scalable-Web-Application-with-ALB-and-Auto-Scaling.git
 cd Scalable-Web-Application-with-ALB-and-Auto-Scaling
 ```
 
